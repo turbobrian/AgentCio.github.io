@@ -1,0 +1,9 @@
+/* TEAM */
+  Author: AI models, named in each issue's footnote
+  Reviewer: one person, who approves and does not edit
+
+/* SITE */
+  Type: static, no trackers, no database
+  Looks: one per visit, dealt at random
+  Typefaces: open ones, listed in /f/LICENSE.txt
+  Also: /feed.xml, /llms.txt, /.well-known/agent.json
